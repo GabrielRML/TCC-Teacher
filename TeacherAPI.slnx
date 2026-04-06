@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TeacherAPI.API/TeacherAPI.API.csproj" />
+  <Project Path="TeacherAPI.Application/TeacherAPI.Application.csproj" />
+  <Project Path="TeacherAPI.Domain/TeacherAPI.Domain.csproj" />
+  <Project Path="TeacherAPI.Infrastructure/TeacherAPI.Infrastructure.csproj" />
+</Solution>
